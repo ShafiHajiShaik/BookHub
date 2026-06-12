@@ -1,0 +1,169 @@
+.home-route {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-main {
+  flex: 1;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.banner-section {
+  background: linear-gradient(135deg, #1a1a3a 0%, #2a2a5a 100%);
+  border-radius: 8px;
+  padding: 60px 40px;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.banner-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.banner-subtitle {
+  font-size: 16px;
+  color: #9ca3af;
+  margin-bottom: 30px;
+}
+
+.find-books-button {
+  padding: 12px 30px;
+  background-color: #5e7eff;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.find-books-button:hover {
+  background-color: #4c5dd9;
+}
+
+.top-rated-section {
+  padding: 40px 0;
+}
+
+.section-container {
+  width: 100%;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.top-rated-slider {
+  width: 100%;
+}
+
+.slick-slide {
+  padding: 0 15px;
+}
+
+.slick-prev,
+.slick-next {
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 24px;
+  color: #5e7eff;
+}
+
+.slick-prev:hover:before,
+.slick-next:hover:before {
+  color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+  .banner-section {
+    padding: 40px 30px;
+  }
+
+  .banner-title {
+    font-size: 28px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-main {
+    padding: 0 15px;
+  }
+
+  .banner-section {
+    padding: 30px 20px;
+    margin: 20px 0;
+  }
+
+  .banner-title {
+    font-size: 24px;
+  }
+
+  .banner-subtitle {
+    font-size: 14px;
+  }
+
+  .find-books-button {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .top-rated-section {
+    padding: 30px 0;
+  }
+
+  .section-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-section {
+    padding: 20px 15px;
+  }
+
+  .banner-title {
+    font-size: 20px;
+  }
+
+  .banner-subtitle {
+    font-size: 12px;
+  }
+
+  .section-title {
+    font-size: 18px;
+  }
+
+  .slick-prev,
+  .slick-next {
+    width: 30px;
+    height: 30px;
+  }
+}
